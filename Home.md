@@ -15,7 +15,7 @@ Welcome to the Req-02-2019-medium wiki!
 | <img width="100" alt="luis" src="https://avatars3.githubusercontent.com/u/32720946?s=400&v=4"> | Pedro |
 | <img width="100" alt="luis" src="https://avatars0.githubusercontent.com/u/32804970?s=400&v=4"> | Guilherme |
 | <img width="100" alt="luis" src="https://avatars1.githubusercontent.com/u/37380789?s=400&v=4"> | Matheus |
-| <img width="100" alt="luis" src="https://avatars1.githubusercontent.com/u/37380789?s=400&v=4"> | William |
+| <img width="100" alt="luis" src="https://avatars2.githubusercontent.com/u/26363750?s=400&v=4"> | William |
 
 
 
