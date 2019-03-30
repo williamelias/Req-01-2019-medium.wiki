@@ -1,6 +1,6 @@
 # Visão Geral
 
-Repositório destinado a documentação dos modelos usados durante o processo de Engenharia de Requisitos, dentro do escopo da disciplina de Engenharia de Requisitos das **Universidade de Brasília**.
+Repositório destinado a documentação dos modelos usados durante o processo de Engenharia de Requisitos, dentro do escopo da disciplina de Engenharia de Requisitos da **Universidade de Brasília**.
 
 ***
 ## Engenharia de Requisitos
@@ -17,14 +17,14 @@ Repositório destinado a documentação dos modelos usados durante o processo de
 
 ## Dados da aplicação escolhida
 
-A aplicação na qual serão aplicados conceitos e práticas de Engenharia de Requisitos é a plataforma de publicação e leitura **MEDIUM**. Ela está acessível através de um site e também uma aplicação mobile.
+A aplicação na qual serão aplicados conceitos e práticas de Engenharia de Requisitos é a plataforma de publicação e leitura **MEDIUM**. Ela está acessível através de um site e também por meio de aplicação mobile android/ios.
 
 ![logo medium](https://github.com/williamelias/Req-02-2019-medium/blob/master/images/medium-logo.png)
 
 * **Fundador:** Evan Williams
 * **Data de lançamento:** 15 de Agosto,2012
 * **Site Oficial:** [Medium](https://medium.com/) 
-* **Proprietátio:** MEDIUM corporation
+* **Proprietário:** MEDIUM corporation
 
 ***
 
