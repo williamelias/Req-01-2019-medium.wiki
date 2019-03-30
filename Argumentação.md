@@ -1,5 +1,6 @@
 ![argumentação](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/images/argumentacao.jpg)
-**(https://www.coladaweb.com/wp-content/uploads/2015/12/20160111-argumentacao-e1452510813753.jpg)**
+
+(https://www.coladaweb.com/wp-content/uploads/2015/12/20160111-argumentacao-e1452510813753.jpg)
 ***
 
 ## Definição
