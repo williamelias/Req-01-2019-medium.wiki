@@ -25,7 +25,7 @@ A aplicação na qual serão aplicados conceitos e práticas de Engenharia de Re
 * **Data de lançamento:** 15 de Agosto,2012
 * **Site Oficial:** [Medium](https://medium.com/) 
 * **Proprietário:** MEDIUM corporation
-* **Principais Concorrentes**
+* **Principais Concorrentes:**
   1. **Com foco em publicação textual/blog:** Wordpress, squarespace
   2. **Com foco na leitura:** Tumblr
 
