@@ -28,6 +28,7 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 * **p5:** Uma plataforma de publicação não é responsável exclusiva por motivar um escritor a publicar seus textos
 
 **Esquemático**:
+
 ### Argumentação 2 - Leitores
 **Proposições**
 * **p1:** As publicações do MEDIUM possuem um teor majoritariamente sério.
@@ -38,6 +39,7 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 * **p6:** (dados ibge)
 
 **Esquemático**:
+
 ### Argumentação 3 - Conteúdo
 **Proposições**
 * **p1:** A plataforma sugere artigos com base em suas leituras
