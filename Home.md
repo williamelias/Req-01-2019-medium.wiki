@@ -7,11 +7,17 @@ Repositório destinado a documentação dos modelos usados durante o processo de
 
 É a área da engenharia de software preocupada com os requisitos de software,e se dá por meio da coleta de requisitos, análise, modelagem e documentação dos mesmos.De uma forma mais direta, ela ocorre - não necessariamente de forma sequencial - por meio das seguintes etapas:
 
-* Pré-rastreabilidade
+* [Pré-rastreabilidade](https://github.com/williamelias/Req-01-2019-medium/wiki/Pr%C3%A9-rastreabilidade)
 * Elicitação de requisitos
 * Modelagem
 * Análise
 * Pós-rastreabilidade
+
+***
+
+## Dados da aplicação escolhida
+
+A aplicação na qual serão aplicados conceitos e práticas de Engenharia de Requisitos é a plataforma de publicação e leitura **MEDIUM**. Ela está acessível através de um site e também uma aplicação mobile.
 
 ![logo medium](https://github.com/williamelias/Req-02-2019-medium/blob/master/images/medium-logo.png)
 ***
