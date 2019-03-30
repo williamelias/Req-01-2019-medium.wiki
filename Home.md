@@ -1,6 +1,6 @@
 # Visão Geral
 
-Repositório destinado a documentação dos modelos usados durante o processo de Engenharia de Requisitos de software.
+Repositório destinado a documentação dos modelos usados durante o processo de Engenharia de Requisitos, dentro do escopo da disciplina de Engenharia de Requisitos das **Universidade de Brasília**.
 
 ***
 ## Engenharia de Requisitos
