@@ -26,6 +26,8 @@ A aplicação na qual serão aplicados conceitos e práticas de Engenharia de Re
 * Site Oficial: [Medium](https://medium.com/) 
 * Proprietátio: MEDIUM corporation
 
+***
+
 # Integrantes
 
 |  | Nome |
