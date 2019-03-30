@@ -20,9 +20,11 @@ Repositório destinado a documentação dos modelos usados durante o processo de
 A aplicação na qual serão aplicados conceitos e práticas de Engenharia de Requisitos é a plataforma de publicação e leitura **MEDIUM**. Ela está acessível através de um site e também uma aplicação mobile.
 
 ![logo medium](https://github.com/williamelias/Req-02-2019-medium/blob/master/images/medium-logo.png)
-***
-**Site Oficial:** [Medium](https://medium.com/) 
 
+* Fundador:Evan Williams
+* Data de lançamento: 15 de Agosto,2012
+* Site Oficial: [Medium](https://medium.com/) 
+* Proprietátio: MEDIUM corporation
 
 # Integrantes
 
