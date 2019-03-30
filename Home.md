@@ -21,10 +21,10 @@ A aplicação na qual serão aplicados conceitos e práticas de Engenharia de Re
 
 ![logo medium](https://github.com/williamelias/Req-02-2019-medium/blob/master/images/medium-logo.png)
 
-* Fundador:Evan Williams
-* Data de lançamento: 15 de Agosto,2012
-* Site Oficial: [Medium](https://medium.com/) 
-* Proprietátio: MEDIUM corporation
+* **Fundador:**Evan Williams
+* **Data de lançamento:** 15 de Agosto,2012
+* **Site Oficial:** [Medium](https://medium.com/) 
+* **Proprietátio:** MEDIUM corporation
 
 ***
 
