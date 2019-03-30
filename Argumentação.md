@@ -29,10 +29,20 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 
 **Esquemático**:
 ### Argumentação 2 - Leitores
-**Proposições**:
+**Proposições**
+* **p1:** As publicações do MEDIUM possuem um teor majoritariamente sério.
+* **p2:** A plataforma é procurada por leitores de assuntos técnicos
+* **p3:** O público-alvo de leitores é mais específico
+* **p4:** A faixa etária dos leitores, em suma, é de jovens-adultos
+* **p5:** O grau de escolaridade dos usuários/leitores é, em grande parte, de nível superior
+* **p6:** (dados ibge)
 
 **Esquemático**:
 ### Argumentação 3 - Conteúdo
-**Proposições**:
-
+**Proposições**
+* **p1:** A plataforma sugere artigos com base em suas leituras
+* **p2:** Essas podem gerar uma bolha de conteúdo, para o usuário leitor
+* **p3:** Essa bolha de conteúdo podem impedir o leitor de explorar outros e novos assuntos
+* **p4:** Os criadores da plataforma tiveram uma preocupação em deixar o leitor em um ambiente confortável por meio de sugestões de conteúdo
+* **p5:** Por conta do ambiente familiar, gera-se uma maior recorrência e fidelidade do leitor para com o site
 **Esquemático**:
