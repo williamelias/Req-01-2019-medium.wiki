@@ -1,3 +1,18 @@
+# Visão Geral
+
+Repositório destinado a documentação dos modelos usados durante o processo de Engenharia de Requisitos de software.
+
+***
+## Engenharia de Requisitos
+
+É a área da engenharia de software preocupada com os requisitos de software,e se dá por meio da coleta de requisitos, análise, modelagem e documentação dos mesmos.De uma forma mais direta, ela ocorre - não necessariamente de forma sequencial - por meio das seguintes etapas:
+
+* Pré-rastreabilidade
+* Elicitação de requisitos
+* Modelagem
+* Análise
+* Pós-rastreabilidade
+
 ![logo medium](https://github.com/williamelias/Req-02-2019-medium/blob/master/images/medium-logo.png)
 ***
 **Site Oficial:** [Medium](https://medium.com/) 
