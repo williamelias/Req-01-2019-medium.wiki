@@ -54,3 +54,5 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 * **p5:** Por conta do ambiente familiar, gera-se uma maior recorrência e fidelidade do leitor para com o site
 
 **Esquemático**:
+
+![conteúdo](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/Argumentacao_3(v2).jpg)
