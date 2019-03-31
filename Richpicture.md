@@ -8,20 +8,29 @@ Os modelos foram dividos em dois pontos de vista diferentes, o ponto de vista do
 
 ### Ponto de vista do Leitor
 
-modelos finais:
+**modelos finais:**
 
-rascunhos iniciais:
+![versão3](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_picture_GuilhermeMarques.png)
 
-### Modelos de Matheus Salles Blanco - 16/0138400
+**rascunhos iniciais:**
+- versão 1  
 
-![RichPicture na visão de Escritor, Modelo 1](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(1)_MatheusSallesBlanco.jpg) 
+![versão 1](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_ver1_guilherme.jpg)
+- versão 2  
 
-RichPicture na visão de Escritor, Modelo 1
+![versão 2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_ver2_guilherme.jpg)
 
-![RichPicture na visão de Escritor, Modelo 2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(2)_MatheusSallesBlanco.jpg)
+### Ponto de vista do Escritor
 
-RichPicture na visão de Escritor, Modelo 2
+**Modelos finais:**
 
 ![RichPicture na visão de Escritor, Modelo 3](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(3)_MatheusSallesBlanco.jpg)
 
-RichPicture na visão de Escritor, Modelo 3
+**Rascunhos iniciais:**
+
+- Versão 1  
+
+![RichPicture na visão de Escritor, Modelo 1](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(1)_MatheusSallesBlanco.jpg) 
+- Versão 2  
+
+![RichPicture na visão de Escritor, Modelo 2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(2)_MatheusSallesBlanco.jpg)
