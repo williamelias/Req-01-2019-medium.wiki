@@ -3,4 +3,4 @@
 ### Docentes responsáveis:
 * Prof. Dr. Maurício Serrano
 * Prof. Dr.ª Milene Serrano
-### Semestre: 02/2019
+### Semestre: 01/2019
