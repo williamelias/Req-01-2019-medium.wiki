@@ -1,5 +1,7 @@
 # Atas de Reunião
 
+<kbd>
+
 ## Reunião 1 - 26/03/2019
 
 ### Pauta: 
@@ -31,8 +33,11 @@
 - Iniciou-se por meio de uma discussão uma argumentação que abrangia os aspectos gerais da aplicação;
 - Foi decidido que o grupo iria realizar a confecção do 5w2h da aplicação;
 - As atividades definidas foram documentadas via issues no repositório em questão.
+</kbd>
 
 ***
+
+<kbd>
 
 ## Reunião 2 - 28/03/2019
 
@@ -60,7 +65,11 @@
 - Os richpictures com foco no escritor foram revisados e complementados, os outros membros do grupo opinaram a respeito das decisões via Telegram;
 - Fora concebida uma argumentação com foco em aspectos gerais da aplicação e posteriormente a mesma foi verificada e validada pelos demais membros do grupo.
 
+</kbd>
+
 ***
+
+<kbd>
 
 ## Reunião 3 - 29/03/2019
 
@@ -89,3 +98,5 @@
 - No decorrer da reunião, foi apresentado ao integrante Guilherme Marques a argumentação realizada anteriormente, para fins de alinhamento e auxílio no entendimento do andamento dos trabalhos;
 Posteriormente, foi-se discutido e argumentado sobre a posição do leitor na plataforma medium. Levando em conta pontos como interatividade, assuntos tratados e como a plataforma se desenvolve para apresentar ao leitor os assuntos que mais lhe interessam. A conclusão foi a dedução das vantagens que o Medium apresenta para o usuário leitor;
 - A segunda argumentação realizada na reunião também tratava sobre a adequação dos assuntos que a plataforma mostra ao leitor. Argumentou-se sobre a inteligência artificial contida no Medium para tal, e seus impactos na usabilidade.
+</kbd>
+
