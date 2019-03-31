@@ -1,5 +1,6 @@
 # Seja Bem-Vindo
-[Visão Geral](https://github.com/williamelias/Req-01-2019-medium/wiki/Home)
+* [Visão Geral](https://github.com/williamelias/Req-01-2019-medium/wiki/Home)
+* [Reuniões](https://github.com/williamelias/Req-01-2019-medium/wiki/Reuni%C3%B5es)
 
 
 # Pré-rastreabilidade
