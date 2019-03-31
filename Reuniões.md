@@ -1,8 +1,68 @@
 # Atas de Reunião
 
-## Reunião 1 - 
+## Reunião 1 - 26/03/2019
 
-## Reunião 2 - 29/03/2019
+### Pauta: 
+
+- Definição de tarefas e estudo da aplicação escolhida;
+
+### Horário: 
+
+- 19:00 a 21:00;
+
+### Formato: 
+
+- Reunião por videochamada;
+
+### Presentes: 
+
+- William Alves;
+- Matheus Salles Blanco;
+- Aline Laureano.
+- Guilherme Marques;
+- Pedro Rodrigues.
+- Luís Cláudio
+- Gabriel Felipe
+
+
+### Decorrer:
+
+- Foi definido, após um certo período, a divisão em richpictures com foco em usuário e escritor;
+- Iniciou-se por meio de uma discussão uma argumentação que abrangia os aspectos gerais da aplicação;
+- Foi decidido que o grupo iria realizar a confecção do 5w2h da aplicação;
+- As atividades definidas foram documentadas via issues no repositório em questão.
+
+***
+
+## Reunião 2 - 28/03/2019
+
+### Pauta: 
+
+- Argumentação da Plataforma Medium;
+
+### Horário: 
+
+- 10:30 a 12:15;
+
+### Formato: 
+
+- Reunião Presencial;
+
+### Presentes: 
+
+- William Alves;
+- Matheus Salles Blanco;
+- Aline Laureano.
+
+### Decorrer:
+
+- No decorrer da reunião foram discutidos os conceitos artefatos de uma argumentação, visando sanar as duvidas referentes ao funcionamento do framework ACE para representação de ideias;
+- Os richpictures com foco no escritor foram revisados e complementados, os outros membros do grupo opinaram a respeito das decisões via Telegram;
+- Fora concebida uma argumentação com foco em aspectos gerais da aplicação e posteriormente a mesma foi verificada e validada pelos demais membros do grupo.
+
+***
+
+## Reunião 3 - 29/03/2019
 
 ### Ata de Reunião, Disciplina Requisitos de Software 1.2019
 
