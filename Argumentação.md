@@ -41,6 +41,7 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 * **p6:** (dados ibge)
 
 **Esquemático**:
+![Conteúdo](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/Argumentacao_1(v2).jpg)
 
 ### Argumentação 3 - Conteúdo
 **Proposições**
