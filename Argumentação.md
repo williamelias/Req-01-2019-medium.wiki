@@ -50,7 +50,7 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 * **p3:** O público-alvo de leitores é mais específico
 * **p4:** A faixa etária dos leitores, em suma, é de jovens-adultos
 * **p5:** O grau de escolaridade dos usuários/leitores é, em grande parte, de nível superior
-* **p6:** (dados ibge)
+* **p6:** A utilização do MEDIUM no Brasil ainda é pouco difundida, tendo menos adeptos do que em países desenvolvidos, pois a massa com grau de escolaridade superior é minoritária, por volta de 15% da população.(Dados:PNAD-IBGE 2017 - [biblioteca ibge](https://biblioteca.ibge.gov.br/visualizacao/livros/liv101576_informativo.pdf))
 
 ***
 
