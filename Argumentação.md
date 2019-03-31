@@ -7,6 +7,7 @@
 A argumentação é um processo no qual há a manipulação de pensamentos de forma organizada tendo como finalidade chegar a uma conclusão sobre dado assunto.
 
 Dentro da disciplina de Engenharia de requisitos os principais modelos e frameworks para se construir uma Argumentação são:
+
 * **Modelo de Toulmin**
 * **Framework IBIS**
 * **Framework de Dung**
@@ -28,8 +29,17 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 * **p4:** Mesmo com uma comunidade ativa, a plataforma não é tão conhecida por usuário comuns
 * **p5:** Uma plataforma de publicação não é responsável exclusiva por motivar um escritor a publicar seus textos
 
-**Esquemático**:
+***
+
+**Rascunho:**
+
+![aspectos gerais rascunho](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/rascunho1.jpg) 
+***
+
+**Esquemático:**
+
 ![aspectos gerais](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/Argumentacao_2(v2).jpg)
+***
 
 ### Argumentação 2 - Leitores
 **Proposições**
@@ -41,8 +51,11 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 * **p5:** O grau de escolaridade dos usuários/leitores é, em grande parte, de nível superior
 * **p6:** (dados ibge)
 
+***
+
 **Esquemático**:
 ![Conteúdo](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/Argumentacao_1(v2).jpg)
+***
 
 ### Argumentação 3 - Conteúdo
 **Proposições**
@@ -52,6 +65,8 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 * **p3:** Essa bolha de conteúdo podem impedir o leitor de explorar outros e novos assuntos
 * **p4:** Os criadores da plataforma tiveram uma preocupação em deixar o leitor em um ambiente confortável por meio de sugestões de conteúdo
 * **p5:** Por conta do ambiente familiar, gera-se uma maior recorrência e fidelidade do leitor para com o site
+
+***
 
 **Esquemático**:
 
