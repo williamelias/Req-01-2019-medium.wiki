@@ -14,6 +14,6 @@ RichPicture na visão de Escritor, Modelo 1
 
 RichPicture na visão de Escritor, Modelo 2
 
-![RichPicture na visão de Escritor, Modelo 3](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(3)_MatheusSallesBlanco.pdf)
+![RichPicture na visão de Escritor, Modelo 3](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(3)_MatheusSallesBlanco.jpg)
 
 RichPicture na visão de Escritor, Modelo 3
