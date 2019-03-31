@@ -34,6 +34,7 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 **Rascunho:**
 
 ![aspectos gerais rascunho](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/rascunho1.jpg) 
+
 ***
 
 **Esquemático:**
@@ -53,6 +54,12 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 
 ***
 
+**Rascunho:**
+
+![leitores](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/rascunho3.jpg) 
+
+***
+
 **Esquemático**:
 ![Conteúdo](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/Argumentacao_1(v2).jpg)
 ***
@@ -65,6 +72,12 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 * **p3:** Essa bolha de conteúdo podem impedir o leitor de explorar outros e novos assuntos
 * **p4:** Os criadores da plataforma tiveram uma preocupação em deixar o leitor em um ambiente confortável por meio de sugestões de conteúdo
 * **p5:** Por conta do ambiente familiar, gera-se uma maior recorrência e fidelidade do leitor para com o site
+
+***
+
+**Rascunho:**
+
+![conteúdo](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/rascunho2.jpg) 
 
 ***
 
