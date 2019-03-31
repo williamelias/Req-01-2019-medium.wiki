@@ -29,6 +29,7 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 * **p5:** Uma plataforma de publicação não é responsável exclusiva por motivar um escritor a publicar seus textos
 
 **Esquemático**:
+![aspectos gerais](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/Argumentacao_2(v2).jpg)
 
 ### Argumentação 2 - Leitores
 **Proposições**
