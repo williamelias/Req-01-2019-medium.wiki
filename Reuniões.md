@@ -100,3 +100,37 @@ Posteriormente, foi-se discutido e argumentado sobre a posição do leitor na pl
 - A segunda argumentação realizada na reunião também tratava sobre a adequação dos assuntos que a plataforma mostra ao leitor. Argumentou-se sobre a inteligência artificial contida no Medium para tal, e seus impactos na usabilidade.
 </kbd>
 
+***
+<kbd>
+
+## Reunião 4 - 31/03/2019
+
+### Pauta: 
+
+- Alinhamento e definições referentes a apresentação na dinâmica;
+
+### Horário: 
+
+- 15:30 a 17:00;
+
+### Formato: 
+
+- Reunião por videochamada;
+
+### Presentes: 
+
+- William Alves;
+- Matheus Salles Blanco;
+- Aline Laureano.
+- Guilherme Marques;
+- Pedro Rodrigues.
+- Gabriel Felipe
+
+
+### Decorrer:
+
+- Foi adicionado ao repositório a extensão ZenHub, para melhor rastreio e visibilidade das atividades desenvolvidas;
+- O grupo fez uma revisão da documentação e foram delegadas atividades para o término das issues;
+</kbd>
+
+
