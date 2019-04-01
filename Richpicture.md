@@ -10,15 +10,21 @@ Os modelos foram dividos em dois pontos de vista diferentes, o ponto de vista do
 
 **modelos finais:**
 
-![versão3](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_picture_GuilhermeMarques.png)
+![versão3_1](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_picture_GuilhermeMarques.png)
+
+![versão3_2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/Rich_picture_Gabriel.png)
 
 **rascunhos iniciais:**
-- versão 1  
+- versões 1  
 
-![versão 1](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_ver1_guilherme.jpg)
-- versão 2  
+![versão 1_1](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_ver1_guilherme.jpg)
+![versão 1_2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/versao1_Gabriel.jpg)
 
-![versão 2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_ver2_guilherme.jpg)
+- versões 2  
+
+![versão 2_1](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_ver2_guilherme.jpg)
+![versão 2_2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/versao2_Gabriel.jpg)
+
 
 ### Ponto de vista do Escritor
 
