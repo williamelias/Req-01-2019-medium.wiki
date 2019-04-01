@@ -29,17 +29,19 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 * **p4:** Mesmo com uma comunidade ativa, a plataforma não é tão conhecida por usuário comuns
 * **p5:** Uma plataforma de publicação não é responsável exclusiva por motivar um escritor a publicar seus textos
 
-***
-
-**Rascunho:**
-
-![aspectos gerais rascunho](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/rascunho1.jpg) 
 
 ***
 
 **Esquemático:**
 
 ![aspectos gerais](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/Argumentacao_2(v2).jpg)
+
+***
+
+**Rascunho:**
+
+![aspectos gerais rascunho](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/rascunho1.jpg) 
+
 ***
 
 ### Argumentação 2 - Leitores
@@ -54,14 +56,15 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 
 ***
 
+**Esquemático**:
+![Conteúdo](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/Argumentacao_1(v2).jpg)
+
+***
+
 **Rascunho:**
 
 ![leitores](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/rascunho3.jpg) 
 
-***
-
-**Esquemático**:
-![Conteúdo](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/Argumentacao_1(v2).jpg)
 ***
 
 ### Argumentação 3 - Conteúdo
@@ -75,12 +78,12 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 
 ***
 
-**Rascunho:**
-
-![conteúdo](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/rascunho2.jpg) 
-
-***
-
 **Esquemático**:
 
 ![conteúdo](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/Argumentacao_3(v2).jpg)
+
+***
+
+**Rascunho:**
+
+![conteúdo](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/argumentations/rascunho2.jpg) 
