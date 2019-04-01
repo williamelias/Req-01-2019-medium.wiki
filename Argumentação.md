@@ -28,6 +28,7 @@ O modelo adotado para a representação da argumentação da plataforma MEDIUM f
 * **p3:** O escritor se sente motivado a publicar seus textos na plataforma
 * **p4:** Mesmo com uma comunidade ativa, a plataforma não é tão conhecida por usuário comuns
 * **p5:** Uma plataforma de publicação não é responsável exclusiva por motivar um escritor a publicar seus textos
+* **p6:** Essa facilidade na busca por conteúdos é um ponto de vantagem na usabilidade geral da plataforma
 
 
 ***
