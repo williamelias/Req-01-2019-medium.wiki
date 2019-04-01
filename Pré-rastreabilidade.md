@@ -10,36 +10,9 @@ A rastreabilidade dos requisitos pode ser definida como a capacidade de rastrear
 
 ## Algumas modelagens para a pré-rastreabilidade
 
-### 5W2H
-A ferramenta 5W2H nada mais é do que um checklist de atividades, prazos e responsabilidades que devem ser desenvolvidas com o máximo de clareza e eficiência por todos os envolvidos em um projeto ou até mesmo em processos dentro da empresa. A sigla é formada pelas iniciais, em inglês, das sete diretrizes que, quando bem estabelecidas, eliminam quaisquer dúvidas que possam aparecer ao longo de um processo ou de uma atividade.
-São elas:
+- [**5W2H aplicado à plataforma Medium**](https://github.com/williamelias/Req-01-2019-medium/wiki/5W2H)
 
-Os 5W:
-* What (o que será feito?)
-* Why (por que será feito?)
-* Where (onde será feito?)
-* When (quando será feito?)
-* Who (por quem será feito?)
+- [**Richpicture aplicado à plataforma Medium**](https://github.com/williamelias/Req-01-2019-medium/wiki/Richpicture)
 
-Os 2H:
-* How (como será feito?)
-* How much(quanto vai custar?)
-
-### Richpicture
-
-Richpicture é um modelo que disponibiliza um mecanismo de construção colaborativa para expressar ideias e analizar problemas complexos ou indefinidos através de desenhos detalhados.
-
-Mesmo se tratando de um modelo informal desenvolvido à mão livre, o richpicture pode apresentar elementos que o caracteriza, entre eles estão:
-
-- Um problema principal, geralmente desenhado no centro da página;
-
-- Operações - que são processos ou funcionalidades que fazem parte do sistema representado;
-
-- Tabelas - que contêm dados que fazem parte do sistema;
-
-- Flechas com descrição - utilizadas para apresentar uma direção e/ou fluxo de informações;
-
-- Limites do sistema - representada como uma fronteira, os limites do sistema servem para agrupar todos os elementos, especialmente as funcionalidades, que um sistema é responsável por apresentar; 
-
-### Argumentação
+- [**Argumentação aplicada à plataforma Medium**](https://github.com/williamelias/Req-01-2019-medium/wiki/Argumenta%C3%A7%C3%A3o)
 
