@@ -8,13 +8,7 @@ Os modelos foram dividos em dois pontos de vista diferentes, o ponto de vista do
 
 ### Ponto de vista do Leitor
 
-**modelos finais:**
-
-![versão3_1](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_picture_GuilhermeMarques.png)
-
-![versão3_2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/Rich_picture_Gabriel.png)
-
-**rascunhos iniciais:**
+**Rascunhos iniciais:**
 - versões 1  
 
 ![versão 1_1](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_ver1_guilherme.jpg)
@@ -25,14 +19,14 @@ Os modelos foram dividos em dois pontos de vista diferentes, o ponto de vista do
 ![versão 2_1](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_ver2_guilherme.jpg)
 ![versão 2_2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/versao2_Gabriel.jpg)
 
-
-### Ponto de vista do Escritor
-
 **Modelos finais:**
 
-![RichPicture na visão de Escritor, Modelo 3](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(3)_MatheusSallesBlanco.jpg)
-![Import Story Pedro, Modelo 2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(2)_Import-story_PedroRodrigues.jpg)
-![New Story Pedro, Modelo 2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(2)_New-Story_PedroRodrigues.jpg)
+![versão3_1](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/rich_picture_GuilhermeMarques.png)
+
+![versão3_2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/Rich_picture_Gabriel.png)
+
+
+### Ponto de vista do Escritor
 
 **Rascunhos iniciais:**
 
@@ -45,3 +39,9 @@ Os modelos foram dividos em dois pontos de vista diferentes, o ponto de vista do
 - Versão 2  
 
 ![RichPicture na visão de Escritor, Modelo 2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(2)_MatheusSallesBlanco.jpg)
+
+**Modelos finais:**
+
+![RichPicture na visão de Escritor, Modelo 3](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(3)_MatheusSallesBlanco.jpg)
+![Import Story Pedro, Modelo 2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(2)_Import-story_PedroRodrigues.jpg)
+![New Story Pedro, Modelo 2](https://github.com/williamelias/Req-01-2019-medium/blob/pre-rastreabilidade/richpictures/RichPicture(2)_New-Story_PedroRodrigues.jpg)
