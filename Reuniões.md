@@ -133,7 +133,7 @@ Posteriormente, foi-se discutido e argumentado sobre a posição do leitor na pl
 - O grupo fez uma revisão da documentação e foram delegadas atividades para o término das issues;
 </kbd>
 
-
+<kbd>
 ## Reunião 5 - 04/04/2019
 
 ### Pauta: 
