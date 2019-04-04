@@ -134,3 +134,33 @@ Posteriormente, foi-se discutido e argumentado sobre a posição do leitor na pl
 </kbd>
 
 
+## Reunião 5 - 04/04/2019
+
+### Pauta: 
+
+- Brainstorm e definição de tarefas para os membros.
+
+### Horário: 
+
+- 18:30 a 20:30;
+
+### Formato: 
+
+- Reunião por videochamada;
+
+### Presentes: 
+
+- William Alves;
+- Matheus Salles Blanco;
+- Aline Laureano;
+- Pedro Rodrigues;
+- Gabriel Felipe;
+
+
+
+### Decorrer:
+
+- Brainstorm produzido em grupo.
+- O grupo revisou as atividades de cada um e delegou correções as mesmas;
+</kbd>
+
